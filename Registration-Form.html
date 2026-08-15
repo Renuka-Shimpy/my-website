@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #d4dadc;
+            padding: 20px;
+        }
+        form {
+            background-color: #f6fcff;
+            padding: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>STUDENT REGISTRATION FORM</h1>
+
+        Roll number:
+        <input type="text" name="rollNo"><br><br>
+
+         Student name:
+        <input type="text" name="studentName"><br><br>
+
+        Father's name:
+        <input type="text" name="fatherName"><br><br>
+
+        Date of Birth:
+        <input type="text" name="dob"><br><br>
+
+        Mobile no:
+        <input type="text" name="mobileNo"><br><br>
+
+        Email id:
+        <input type="text" name="email"><br><br>
+
+        Password:
+        <input type="text" name="password"><br><br>
+
+        <h3>Gender:</h3>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+
+       <h3>Language:</h3> 
+        <input type="radio" name="language" value="English">English
+        <input type="radio" name="language" value="Hindi">Hindi
+
+        <h3>Subjects:</h3>
+        <input type="checkbox" name="subjectMath" value="Math"> Math<br>
+        <input type="checkbox" name="subjectScience" value="Science"> Science<br>
+        <input type="checkbox" name="subjectEnglish" value="English"> English<br><br>
+
+        Course:<br>
+        <select name="course">
+            <option value="">Select Course</option>
+            <option value="BCA">BCA</option>
+            <option value="BSc">BSc</option>
+            <option value="BTech">B.Tech</option>
+        </select><br><br>
+
+        Address:<br>
+        <textarea name="address" rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

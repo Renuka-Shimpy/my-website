@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Basics Demo</title>
+</head>
+<body>
+    <h2>JavaScript:</h2>
+    <p id="output"></p>
+
+    <script>
+        //variable
+        let result = "<h3>Variable</h3>";
+        let studentName = "Renuka";
+        let marks = 88;
+        const course = "CSE";
+
+        result += "Student Name: " + studentName + "<br>";
+        result += "Course: " + course + "<br>";
+        result += "Marks: " + marks + "<br><br>";
+
+        // Function
+        result += "<h3>Function</h3>";
+        function getGrade(score) {
+            if (score >= 90) {
+                return "A";
+            } else if (score >= 75) {
+                return "B";
+            } else if (score >= 50) {
+                return "C";
+            } else {
+                return "Fail";
+            }
+        }
+
+        let grade = getGrade(marks);
+        result += "Grade (using function + condition): " + grade + "<br><br>";
+
+        // Loop - for loop
+        result += "<h3>Loop</h3>";
+        result += "For Loop (1 to 5): <br>";
+        for (let i = 1; i <= 5; i++) {
+            result += i + " ";
+        }
+
+        result += "<br><br>";
+
+        // Loop - while loop
+        result += "<h3>While Loop</h3>";
+        result += "While Loop (5 to 1): <br>";
+        let j = 5;
+        while (j >= 1) {
+            result += j + " ";
+            j--;
+        }
+
+        document.getElementById("output").innerHTML = result;
+    </script>
+</body>
+</html>

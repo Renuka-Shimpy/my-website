@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(140deg, #e9f5ff, #f9f6ff 60%, #fff7ef);
+    color: #1f2937;
+    padding: 24px 14px;
+}
+
+.page {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 18px;
+}
+
+.site-header {
+    background: linear-gradient(120deg, #1f3a5f, #2f5f95);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 26px 18px;
+    text-align: center;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 28px rgba(24, 52, 89, 0.22);
+}
+
+.site-header h1 {
+    font-size: 1.9rem;
+    margin-bottom: 8px;
+}
+
+.home-main {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 26px 18px 28px;
+    box-shadow: 0 10px 30px rgba(32, 42, 57, 0.14);
+}
+
+.assignments-section h2 {
+    font-size: 1.7rem;
+    text-align: center;
+    color: #0f3c65;
+}
+
+.intro-text {
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 26px;
+    color: #4b5563;
+}
+
+.category-menu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.menu-item {
+    position: relative;
+}
+
+.menu-item summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.menu-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu-button {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 12px;
+    background: linear-gradient(125deg, #2b5c88, #4f7ebf);
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(33, 73, 124, 0.24);
+}
+
+.submenu {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #dbe7f3;
+    border-radius: 12px;
+    box-shadow: 0 14px 26px rgba(15, 32, 56, 0.16);
+    overflow: hidden;
+    display: none;
+    z-index: 50;
+}
+
+.menu-item[open] .submenu {
+    display: block;
+}
+
+.submenu a {
+    display: block;
+    text-decoration: none;
+    color: #1f2937;
+    padding: 10px 12px;
+    border-bottom: 1px solid #edf2f7;
+    font-weight: 600;
+}
+
+.submenu a:last-child {
+    border-bottom: none;
+}
+
+.submenu a:hover {
+    background-color: #f7f9fc;
+}
+
+
+@media (max-width: 900px) {
+    .category-menu {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .category-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .submenu {
+        position: static;
+        margin-top: 8px;
+    }
+}

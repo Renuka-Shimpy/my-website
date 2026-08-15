@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Task List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            color: #000;
+        }
+        input, button {
+            padding: 8px;
+            border: 1px solid #999;
+            font-size: 14px;
+        }
+        button {
+            margin-left: 6px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-top: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .done {
+            text-decoration: line-through;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <h1>Daily Tasks</h1>
+    <div>
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button id="addBtn">Add</button>
+        <button id="clearBtn">Clear</button>
+    </div>
+    <p>Total Tasks: <span id="taskCount">0</span></p>
+    <ul id="taskList"></ul>
+
+    <script>
+        const taskInput = document.getElementById('taskInput');
+        const addBtn = document.getElementById('addBtn');
+        const clearBtn = document.getElementById('clearBtn');
+        const taskList = document.getElementById('taskList');
+        const taskCount = document.getElementById('taskCount');
+
+        function updateCount() {
+            taskCount.textContent = taskList.children.length;
+        }
+
+        addBtn.onclick = function () {
+            const value = taskInput.value.trim();
+            if (!value) return;
+
+            const li = document.createElement('li');
+            li.textContent = value;
+            li.onclick = function () {
+                li.classList.toggle('done');
+            };
+            taskList.appendChild(li);
+            taskInput.value = '';
+            updateCount();
+        };
+
+        clearBtn.onclick = function () {
+            taskList.innerHTML = '';
+            updateCount();
+        };
+    </script>
+</body>
+</html>
